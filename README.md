@@ -1,4 +1,4 @@
-# PHP Decoder | PHP Source Recovery Services
+# PHP Decoder | PHP Source Recovery & Decoding Services
 
 PHP Decoder provides professional PHP source recovery and decoding services for protected PHP applications, including ionCube, SourceGuardian, legacy Zend and other PHP protection formats.
 
@@ -60,6 +60,30 @@ For bulk PHP decoding requests, contact our Telegram support team.
 
 ---
 
+## 🎁 Free Demo & PHP Decoder Preview
+
+PHP Decoder offers a free demo and preview option for eligible PHP files, allowing users to evaluate our decoding capabilities before requesting a full service.
+
+### Free Demo Features
+
+- Free PHP decoding preview for eligible files
+- Test decoding capabilities before ordering
+- Sample source recovery preview
+- Compatibility assessment for supported PHP protectors
+- Technical evaluation of submitted PHP files
+
+### Request Your Free Demo
+
+Interested in testing our PHP decoder service?
+
+Contact our support team on Telegram to request a free demo.
+
+**[Request Free Demo](https://t.me/phpdec_sup)**
+
+*Free demo availability depends on file compatibility, protection format and technical requirements.*
+
+---
+
 ## 💻 Supported PHP Versions
 
 PHP Decoder provides services for legacy and modern PHP environments, subject to technical compatibility.
@@ -87,6 +111,7 @@ PHP Decoder provides services for legacy and modern PHP environments, subject to
 ## 🌟 Why Choose PHP Decoder?
 
 - **Professional PHP Recovery:** Specialized PHP decoding and source recovery services.
+- **Free Demo Available:** Test eligible files before requesting a full service.
 - **Modern Compatibility:** Support for modern ionCube and SourceGuardian protection formats.
 - **Legacy Application Recovery:** Assistance with older PHP projects.
 - **Batch Processing:** Project-based assessment for multiple files and application packages.
@@ -127,6 +152,16 @@ Yes. SourceGuardian 17 protected PHP files are supported, subject to technical c
 
 Yes. PHP 8.5 is included in our supported PHP environment range, subject to compatibility with the specific protection format.
 
+### Is a free demo available?
+
+Yes. PHP Decoder offers a free demo and preview option for eligible PHP files.
+
+Contact our Telegram support team to request a free demo.
+
+### Can I test the service before ordering?
+
+Yes. You can contact our support team to check free demo availability for your PHP file.
+
 ### Can I submit multiple PHP files?
 
 Yes. Bulk and batch PHP recovery projects can be discussed with our support team.
@@ -155,7 +190,7 @@ Services, updates and announcements.
 
 [https://t.me/phpdec_sup](https://t.me/phpdec_sup)
 
-Technical assistance, service inquiries and compatibility questions.
+Technical assistance, service inquiries, compatibility questions and free demo requests.
 
 ---
 
@@ -167,13 +202,13 @@ Visit our official Telegram channel to explore our services or contact our suppo
 
 **PHP Decoder — Your PHP Source Recovery Partner**
 
-[Explore Our Services](https://t.me/phpdecoder_channel) | [Contact Support](https://t.me/phpdec_sup)
+[Explore Our Services](https://t.me/phpdecoder_channel) | [Request Free Demo](https://t.me/phpdec_sup) | [Contact Support](https://t.me/phpdec_sup)
 
 ---
 
 ## 🔎 SEO Keywords
 
-PHP Decoder, PHP Source Recovery, PHP Decoder Service, ionCube Decoder, ionCube 15 Decoder, SourceGuardian Decoder, SourceGuardian 17 Decoder, PHP Code Recovery, PHP Source Code Restoration, PHP Decryption Service, PHP 8.5 Decoder, Legacy PHP Recovery, Bulk PHP Decoder, PHP Application Recovery.
+PHP Decoder, PHP Source Recovery, PHP Decoder Service, Free PHP Decoder Demo, PHP Decoder Preview, ionCube Decoder, ionCube 15 Decoder, SourceGuardian Decoder, SourceGuardian 17 Decoder, PHP Code Recovery, PHP Source Code Restoration, PHP Decryption Service, PHP 8.5 Decoder, Legacy PHP Recovery, Bulk PHP Decoder, PHP Application Recovery.
 
 ---
 
